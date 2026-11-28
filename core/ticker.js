@@ -4,7 +4,7 @@
 const fs = require('node:fs');
 const nodePath = require('node:path');
 
-const MAX_LEN = 300; // Text in OBS wird sonst breiter als die Textur erlaubt (ca. 4000 Pixel bei 22 px Space Mono)
+const MAX_LEN = 300; // Text in OBS wird sonst breiter als die Textur erlaubt (ca. 4000 Pixel bei 17 px Martian Mono)
 const MIN_LEN = 170; // mindestens so lang, damit das Band durchgehend gefüllt bleibt
 
 const clip = (s, n) => (s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s);

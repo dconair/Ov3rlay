@@ -1,7 +1,24 @@
-/* Gemeinsame Gestaltung für Alerts und Chat: flach, hart, ohne Verläufe. */
-@font-face { font-family: "Anton"; src: local("Anton"), local("Anton Regular"), url("../fonts/Anton-Regular.ttf"); }
-@font-face { font-family: "Space Mono"; font-weight: 400; src: local("Space Mono"), url("../fonts/SpaceMono-Regular.ttf"); }
-@font-face { font-family: "Space Mono"; font-weight: 700; src: local("Space Mono Bold"), url("../fonts/SpaceMono-Bold.ttf"); }
-:root { --ink: #0e0f0f; --bone: #ece6d6; --lime: #c8f31d; --hot: #ff6200; --muted: #8c8778; }
+/* Gemeinsame Gestaltung ("Cue"): Text auf weichen Scrims statt in Kästen, die Haarlinie als einziges Grafikelement,
+   Namen in Sporting Grotesque, Zahlen und kleine Beschriftungen in Martian Mono. Nur transform, opacity und clip-path werden animiert. */
+@font-face { font-family: "DC Display"; font-weight: 700; src: url("../fonts/SportingGrotesque-Bold.otf"), local("Sporting Grotesque Bold"); }
+@font-face { font-family: "DC Display"; font-weight: 400; src: url("../fonts/SportingGrotesque-Regular.otf"), local("Sporting Grotesque"); }
+@font-face { font-family: "DC Mono"; font-weight: 400; src: url("../fonts/MartianMono-Regular.ttf"), local("Martian Mono"); }
+@font-face { font-family: "DC Mono"; font-weight: 700; src: url("../fonts/MartianMono-Bold.ttf"), local("Martian Mono Bold"); }
+:root {
+  --ink: #0e0f0f; --paper: #ece6d6; --lime: #c8f31d; --hot: #ff6200;
+  --muted: rgba(236, 230, 214, .66); --line: rgba(236, 230, 214, .18);
+  --grad: linear-gradient(90deg in oklab, var(--lime), var(--hot));
+  --out: cubic-bezier(.16, 1, .3, 1);   /* lang und weich hinein (expo.out) */
+  --in: cubic-bezier(.7, 0, .84, 0);    /* kurz hinaus (expo.in) */
+  --shadow: 0 2px 16px rgba(0, 0, 0, .7), 0 0 2px rgba(0, 0, 0, .6);
+}
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { width: 1920px; height: 1080px; overflow: hidden; background: transparent; font-family: "Space Mono", monospace; color: var(--bone); }
+html, body { width: 1920px; height: 1080px; overflow: hidden; background: transparent; color: var(--paper);
+  font: 400 28px/1.25 "DC Display", "Helvetica Neue", "Segoe UI", sans-serif; -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums; }
+.disp { font-family: "DC Display"; font-weight: 700; text-transform: uppercase; line-height: .98; letter-spacing: -.012em; }
+.tag { font: 700 15px/1 "DC Mono", monospace; letter-spacing: .32em; text-transform: uppercase; color: var(--a, var(--lime)); }
+.mask { display: block; overflow: hidden; padding: .24em 0 .12em; margin: -.24em 0 -.12em; }   /* Zeilenmaske: Inhalt steigt von unten heraus; oben Platz für Umlaute */
+.ch { display: inline-block; will-change: transform; }
+.hair { position: relative; height: 2px; background: var(--line); }
+.hair i { position: absolute; inset: 0; background: var(--grad); }
+.scrim { position: absolute; pointer-events: none; background: radial-gradient(closest-side, rgba(14, 15, 15, .74), rgba(14, 15, 15, .4) 58%, rgba(14, 15, 15, 0)); }
