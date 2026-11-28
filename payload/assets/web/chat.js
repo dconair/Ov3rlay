@@ -5,17 +5,38 @@
   var box = document.getElementById("chat");
   var max = cfg.chatMax || 6, life = (cfg.chatSeconds || 25) * 1000;
 
+  var scrim = document.getElementById("scrim");
+  var OUT = window.DC.OUT, IN = window.DC.IN;
+
+  // Zeilen gleiten an ihren neuen Platz (FLIP), wenn oben etwas hinzukommt oder wegfällt
+  function flip(change) {
+    var kids = Array.prototype.slice.call(box.children);
+    var before = kids.map(function (k) { return k.getBoundingClientRect().top; });
+    change();
+    kids.forEach(function (k, i) {
+      if (!k.parentNode) return;
+      var dy = before[i] - k.getBoundingClientRect().top;
+      if (dy) k.animate([{ transform: "translateY(" + dy + "px)" }, { transform: "none" }], { duration: 800, easing: OUT });
+    });
+    scrim.classList.toggle("on", box.children.length > 0);
+  }
   function add(user, text, mod, id, uid, provider) {
     var m = document.createElement("div"); m.className = "msg" + (mod ? " mod" : "");
     if (id) m.dataset.id = id; if (uid) m.dataset.uid = uid; if (provider) m.dataset.provider = provider;
     var b = document.createElement("b"); b.textContent = user;
-    m.append(b, document.createTextNode(text)); box.append(m);
-    while (box.children.length > max) drop(box.firstElementChild);
+    m.append(b, document.createTextNode(text));
+    flip(function () {
+      box.append(m);
+      while (box.children.length > max) box.firstElementChild.remove();
+    });
+    m.animate([{ opacity: 0, transform: "translateX(34px)", clipPath: "inset(0 0 100% 0)" }, { opacity: 1, transform: "none", clipPath: "inset(0 0 0 0)" }], { duration: 900, easing: OUT });
     setTimeout(function () { drop(m); }, life);
   }
   function drop(m) {
-    if (!m || !m.parentNode || m.classList.contains("out")) return;
-    m.classList.add("out"); setTimeout(function () { m.remove(); }, 360);
+    if (!m || !m.parentNode || m.dataset.out) return;
+    m.dataset.out = "1";
+    m.animate([{ opacity: 1, transform: "none" }, { opacity: 0, transform: "translateX(26px)" }], { duration: 450, easing: IN, fill: "forwards" }).finished
+      .then(function () { flip(function () { m.remove(); }); });
   }
   window.dcChat = add; // dcChat("name", "text", istMod)
   function removeWhere(attr, value) {

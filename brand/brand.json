@@ -10,9 +10,9 @@
     "muted": "#8C8778"
   },
   "font": {
-    "family": "Anton",
-    "mono": "Space Mono",
-    "note": "Mitgelieferte Schriften: Anton (Überschriften) und Space Mono (Text, Laufband), beide SIL Open Font License (Lizenztexte in payload/assets/fonts/). Eigene Schriften: .ttf/.otf nach payload/assets/fonts/ legen und hier die Familiennamen eintragen; leer = Systemschrift (macOS: Helvetica Neue/Menlo, Windows: Segoe UI/Consolas)."
+    "family": "Sporting Grotesque",
+    "mono": "Martian Mono",
+    "note": "Mitgelieferte Schriften: Sporting Grotesque (Namen, Überschriften, Text; Velvetyne, SIL Open Font License) und Martian Mono (Zahlen, Laufband, kleine Beschriftungen; Evil Martians, SIL OFL). Lizenztexte in payload/assets/fonts/. Eigene Schriften: .ttf/.otf nach payload/assets/fonts/ legen und hier die Familiennamen eintragen; leer = Systemschrift (macOS: Helvetica Neue/Menlo, Windows: Segoe UI/Consolas)."
   },
   "coop": {
     "note": "Partner-Modus (nur auf Abruf, Strg+Alt+P ein, Strg+Alt+O aus): kleines Namensschild mit Logo des Partners. Das Partner-Logo gehört nicht ins Repository, die Datei liegt lokal unter assets/branding/partner_logo.png.",

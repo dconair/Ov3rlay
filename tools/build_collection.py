@@ -101,8 +101,7 @@ class Collection:
         return self.source("image_source", name, {"file": self.asset(rel), "unload": False}, **kw)
 
     def text(self, name, text, size, color="light", mono=False, bold=False, filters=None, **extra):
-        """Anton (Überschrift) oder Space Mono (mono=True); Anton gibt es nur in einem Schnitt."""
-        bold = bold and mono
+        """Sporting Grotesque (Namen, Überschriften) oder Martian Mono (mono=True: Zahlen, Laufband, kleine Beschriftungen)."""
         face = "{{FONT_MONO}}" if mono else "{{FONT_FACE}}"
         style = "Bold" if bold else "Regular"
         font = {"face": face, "size": size, "flags": 1 if bold else 0, "style": style}
@@ -175,12 +174,6 @@ class Collection:
         self.source("ffmpeg_source", "BG Loop", {
             "local_file": self.asset("video/bg_loop.mp4"), "is_local_file": True, "looping": True,
             "close_when_inactive": False, "restart_on_activate": False, "hw_decode": False})
-        self.source("ffmpeg_source", "EQ Bars", {
-            "local_file": self.asset("video/eq_bars.webm"), "is_local_file": True, "looping": True,
-            "close_when_inactive": False, "restart_on_activate": False, "hw_decode": False})
-        self.source("ffmpeg_source", "EQ Bars Gradient", {
-            "local_file": self.asset("video/eq_bars_gradient.webm"), "is_local_file": True, "looping": True,
-            "close_when_inactive": False, "restart_on_activate": False, "hw_decode": False})
         self.source("ffmpeg_source", "Live Tag", {
             "local_file": self.asset("video/live_tag.webm"), "is_local_file": True, "looping": True,
             "close_when_inactive": False, "restart_on_activate": False, "hw_decode": False})
@@ -210,18 +203,18 @@ class Collection:
                         ("compressor_filter", "Kompressor", {"ratio": 4.0, "threshold": -18.0, "attack_time": 6.0,
                                                              "release_time": 60.0, "output_gain": 0.0}),
                         ("limiter_filter", "Limiter", {"threshold": -3.0, "release_time": 60.0})])
-        # Texte
+        # Texte. Titelkarten sind auf Mac und Windows Browserquellen (web/card.js); diese Textquellen gelten nur dort, wo es keinen Browser gibt.
         for key, label in (("starting", "Starting"), ("brb", "BRB"), ("ending", "Ending"), ("lost", "Lost")):
             eyebrow, headline, sub = t[key]
-            self.text(f"Txt {label} Eyebrow", eyebrow, 30, color="primary", mono=True, bold=True)
-            self.text(f"Txt {label}", headline, 150)
-            self.text(f"Txt {label} Sub", sub, 30, color="muted", mono=True)
-        self.text("Txt Handle", BRAND["handle"], 26, color="primary", mono=True, bold=True)
-        self.text("Txt Partner Name", BRAND["coop"]["name"].upper(), 18, mono=True, bold=True)
-        self.text("Txt LT Name", t["lower_third"][0].upper(), 26, mono=True, bold=True)
-        self.text("Txt LT Title", t["lower_third"][1], 15, color="primary", mono=True, bold=True)
+            self.text(f"Txt {label} Eyebrow", eyebrow, 24, color="primary", mono=True, bold=True)
+            self.text(f"Txt {label}", headline, 96, bold=True)
+            self.text(f"Txt {label} Sub", sub, 28, color="light")
+        self.text("Txt Handle", BRAND["handle"], 20, color="muted", mono=True, bold=True)
+        self.text("Txt Partner Name", BRAND["coop"]["name"].upper(), 16, mono=True, bold=True)
+        self.text("Txt LT Name", t["lower_third"][0].upper(), 54, bold=True)
+        self.text("Txt LT Title", t["lower_third"][1], 16, color="primary", mono=True, bold=True)
         # Laufband: liest ticker.txt (Tracklist, laufender Titel, Ort), läuft endlos von rechts nach links
-        self.text("Txt Ticker", "", 22, mono=True, bold=True, from_file=True, text_file=self.asset("ticker.txt"),
+        self.text("Txt Ticker", "", 17, mono=True, from_file=True, text_file=self.asset("ticker.txt"),
                   filters=[("scroll_filter", "Lauftext", {"speed_x": 90.0, "speed_y": 0.0, "loop": True,
                                                           "limit_cx": False, "limit_cy": False})])
         # Browserquellen für Alerts und Chat (transparente Seiten, selbst gestaltet)
@@ -229,6 +222,8 @@ class Collection:
         self.web("Web Chat", "web/chat.html")
         self.web("Web Countdown Start", "web/countdown_start.html")
         self.web("Web Countdown BRB", "web/countdown_brb.html")
+        self.web("Web Card Ending", "web/card_ending.html")
+        self.web("Web Card Lost", "web/card_lost.html")
 
     def define_scenes(self):
         move_or_slide = ("dc Move", 600) if self.move else ("dc Slide", 450)
@@ -236,30 +231,32 @@ class Collection:
         off_iphone, off_sony = "Cam Offline iPhone", "Cam Offline Sony A7 II"
 
         # Wiederverwendbare Bausteine (Unterstrich = Hilfsszene)
+        # Namens-Einblendung auf Abruf: Scrim und Haarlinie als Bild, Name und Zeile als Text darüber
         lt = self.scene("_Lower Third Inhalt")
         lt.add("Lower Third Plate", (0, 0))
-        lt.add("Txt LT Name", (32, 20))
-        lt.add("Txt LT Title", (34, 62))
+        lt.add("Txt LT Name", (36, 42))
+        lt.add("Txt LT Title", (38, 116))
         lower = self.scene("_Lower Third")
-        lower.add("_Lower Third Inhalt", (40, 890), visible=False, show=("slide_transition", {"direction": "right"}),
+        lower.add("_Lower Third Inhalt", (40, 800), visible=False, show=("slide_transition", {"direction": "right"}),
                   hide=("slide_transition", {"direction": "left"}), hotkeys=("OBS_KEY_L", "OBS_KEY_H"))
+        # Oben links nur das kleine Logo mit LIVE-Zeichen
         bug = self.scene("_Bug")
-        bug.add("Logo", (40, 36), scale=0.09)
-        bug.add("Live Tag", (96, 39))
+        bug.add("Logo", (36, 28), scale=0.13)
+        bug.add("Live Tag", (112, 44))
         # Partner-Schild (nur auf Abruf, standardmäßig aus): Strg+Alt+P ein, Strg+Alt+O aus
         pin = self.scene("_Partner Inhalt")
         pin.add("Partner Plate", (0, 0))
-        pin.add("Partner Logo", (10, 5), bounds=(40, 40), bounds_type=BOUNDS_INNER)
-        pin.add("Txt Partner Name", (62, 14))
+        pin.add("Partner Logo", (22, 16), bounds=(40, 40), bounds_type=BOUNDS_INNER)
+        pin.add("Txt Partner Name", (76, 28))
         partner = self.scene("_Partner")
-        partner.add("_Partner Inhalt", (1590, 36), visible=False, show=("slide_transition", {"direction": "left"}),
+        partner.add("_Partner Inhalt", (1540, 28), visible=False, show=("slide_transition", {"direction": "left"}),
                     hide=("slide_transition", {"direction": "right"}), hotkeys=("OBS_KEY_P", "OBS_KEY_O"))
         # Laufband unten: Tracklist, laufender Titel, Ort. Standardmäßig an, Strg+Alt+Z aus, Strg+Alt+T an.
         tin = self.scene("_Ticker Inhalt")
         tin.add("Ticker Plate", (0, 0))
-        tin.add("Txt Ticker", (0, 11))
+        tin.add("Txt Ticker", (0, 79))
         ticker = self.scene("_Ticker")
-        ticker.add("_Ticker Inhalt", (0, H - 46), show=("slide_transition", {"direction": "up"}),
+        ticker.add("_Ticker Inhalt", (0, H - 118), show=("slide_transition", {"direction": "up"}),
                    hide=("slide_transition", {"direction": "down"}), hotkeys=("OBS_KEY_T", "OBS_KEY_Z"))
         web = None
         if "Web Alerts" in self.sources:
@@ -283,23 +280,26 @@ class Collection:
             if frame:
                 scene.add("Frame Cam", pos, bounds=size, bounds_type=BOUNDS_INNER)
 
-        def title_card(scene, label, countdown=None, eq="EQ Bars"):
-            """Titelszene: Hintergrund, Equalizer, Text links, rechts Countdown (Starting, BRB) oder großes Logo."""
+        def title_card(scene, label, card):
+            """Titelszene: Beatgrid-Hintergrund und die Karte als Browserquelle (Überschrift, Zeit, Wellenform).
+            Ohne Browser (Linux-Test) stehen stattdessen schlichte Textquellen da."""
             scene.add("BG Loop", (0, 0), bounds=(W, H), bounds_type=BOUNDS_OUTER)
-            scene.add(eq, (0, H - 46 - 170))
-            scene.add(f"Txt {label} Eyebrow", (120, 290))
-            scene.add(f"Txt {label}", (120, 340))
-            scene.add(f"Txt {label} Sub", (120, 700))
-            scene.add("Txt Handle", (120, 770))
-            if countdown:
-                if countdown in self.sources:  # im Linux-Testsystem gibt es keine Browserquellen
-                    scene.add(countdown, (0, 0))
-                overlay(scene, bug=True, lower=False)
+            if card in self.sources:
+                scene.add(card, (0, 0))
             else:
-                scene.add("Logo", (1440, 300), scale=0.75)
-                overlay(scene, bug=False, lower=False)
+                scene.add(f"Txt {label} Eyebrow", (120, 190))
+                scene.add(f"Txt {label}", (120, 250))
+                scene.add(f"Txt {label} Sub", (120, 640))
+                scene.add("Txt Handle", (120, 720))
+            overlay(scene, bug=True, lower=False)
 
-        title_card(self.scene("01 Starting Soon", "OBS_KEY_1"), "Starting", "Web Countdown Start", eq="EQ Bars Gradient")
+        title_card(self.scene("01 Starting Soon", "OBS_KEY_1"), "Starting", "Web Countdown Start")
+
+        s = self.scene("02 Kamera iPhone", "OBS_KEY_2", move_or_slide)
+        cam(s, off_iphone, cam_iphone, (0, 0), (W, H)); overlay(s)
+
+        s = self.scene("03 Kamera Sony", "OBS_KEY_3", move_or_slide)
+        cam(s, off_sony, cam_sony, (0, 0), (W, H)); overlay(s)
 
         s = self.scene("02 Kamera iPhone", "OBS_KEY_2", move_or_slide)
         cam(s, off_iphone, cam_iphone, (0, 0), (W, H)); overlay(s)
@@ -309,13 +309,13 @@ class Collection:
 
         s = self.scene("04 Dual Cam", "OBS_KEY_4", move_or_slide)
         s.add("BG Loop", (0, 0), bounds=(W, H), bounds_type=BOUNDS_OUTER)
-        cam(s, off_iphone, cam_iphone, (50, 190), (880, 495), frame=True)
-        cam(s, off_sony, cam_sony, (990, 190), (880, 495), frame=True)
+        cam(s, off_iphone, cam_iphone, (60, 110), (880, 495), frame=True)
+        cam(s, off_sony, cam_sony, (980, 110), (880, 495), frame=True)
         overlay(s)
 
         s = self.scene("05 Screen + Cam", "OBS_KEY_5", move_or_slide)
         s.add("Screen", (0, 0), bounds=(W, H), bounds_type=BOUNDS_INNER)
-        cam(s, off_sony, cam_sony, (1330, 690), (540, 304), frame=True)
+        cam(s, off_sony, cam_sony, (1330, 650), (540, 304), frame=True)
         overlay(s, bug=False)
 
         s = self.scene("06 Screen Only", "OBS_KEY_6", move_or_slide)
@@ -323,9 +323,9 @@ class Collection:
         overlay(s, bug=False, lower=False)
 
         title_card(self.scene("07 BRB", "OBS_KEY_7"), "BRB", "Web Countdown BRB")
-        title_card(self.scene("08 Ending", "OBS_KEY_8"), "Ending")
+        title_card(self.scene("08 Ending", "OBS_KEY_8"), "Ending", "Web Card Ending")
         # Notfall-Szene für IRL/Verbindungsabbruch: eingebauter Fade (OBS speichert nur konfigurierbare Übergänge, daher kein eigener) statt Stinger, damit sie sofort greift
-        title_card(self.scene("09 Connection Lost", "OBS_KEY_9", ("Fade", 300)), "Lost")
+        title_card(self.scene("09 Connection Lost", "OBS_KEY_9", ("Fade", 300)), "Lost", "Web Card Lost")
 
 
 class Scene:

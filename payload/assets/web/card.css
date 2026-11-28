@@ -1,0 +1,28 @@
+/* Titelkarten (Starting, BRB, Ending, Verbindung weg): transparent über dem Beatgrid-Hintergrund. Oben links die Überschrift,
+   unten rechts die Zeit, ganz unten die Wellenform mit dem Abspielkopf. */
+#card { position: absolute; inset: 0; }
+#head { position: absolute; left: 120px; top: 150px; width: 1560px; }
+#head .row { display: flex; align-items: center; gap: 28px; margin-bottom: 52px; }
+#head .row .rule { position: relative; width: 150px; height: 2px; background: var(--line); }
+#head .row .rule i { position: absolute; inset: 0; background: var(--grad); transform-origin: 0 50%; }
+#head .row .muted { color: var(--muted); }
+#headline { font-size: 150px; }
+body.lost #head .row .tag:first-child { color: var(--hot); }
+#headline .l { display: block; white-space: nowrap; }
+#sub { margin-top: calc(44px - .24em); font-size: 36px; color: var(--muted); }
+#sub span { display: block; }
+#clock { position: absolute; left: 1150px; top: 610px; width: 650px; }
+#clock .tag { display: block; margin-bottom: 18px; color: var(--lime); }
+#digits { display: flex; height: 1em; font: 700 190px/1 "DC Mono", monospace; letter-spacing: -.02em; color: var(--paper); overflow: hidden; }
+.d { position: relative; width: .62em; height: 1em; overflow: hidden; }
+.d span { position: absolute; left: 0; top: 0; width: 100%; text-align: center; }
+.colon { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .24em; width: .3em; animation: blink 1s steps(2) infinite; }
+.colon::before, .colon::after { content: ""; width: .085em; height: .085em; background: var(--lime); }
+@keyframes blink { 50% { opacity: .25; } }
+#done { display: none; font-size: 60px; line-height: 1.02; color: var(--lime); }
+body.finished #digits, body.finished #clock .tag { display: none; }
+body.finished #done { display: block; }
+#wave { position: absolute; left: 120px; top: 842px; width: 1680px; height: 196px; }
+#wave canvas { display: block; }
+#wave .ends { display: flex; justify-content: space-between; margin-top: 4px; }
+#wave .ends .tag { color: var(--muted); font-size: 13px; }

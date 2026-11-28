@@ -89,68 +89,6 @@
   },
   {
    "prev_ver": 503316482,
-   "name": "EQ Bars",
-   "uuid": "083027c7-87be-5d33-8938-0641018a7671",
-   "id": "ffmpeg_source",
-   "versioned_id": "ffmpeg_source",
-   "settings": {
-    "local_file": "{{ASSETS}}/video/eq_bars.webm",
-    "is_local_file": true,
-    "looping": true,
-    "close_when_inactive": false,
-    "restart_on_activate": false,
-    "hw_decode": false
-   },
-   "mixers": 0,
-   "sync": 0,
-   "flags": 0,
-   "volume": 1.0,
-   "balance": 0.5,
-   "enabled": true,
-   "muted": false,
-   "push-to-mute": false,
-   "push-to-mute-delay": 0,
-   "push-to-talk": false,
-   "push-to-talk-delay": 0,
-   "hotkeys": {},
-   "deinterlace_mode": 0,
-   "deinterlace_field_order": 0,
-   "monitoring_type": 0,
-   "private_settings": {}
-  },
-  {
-   "prev_ver": 503316482,
-   "name": "EQ Bars Gradient",
-   "uuid": "313e990c-2d24-5a4d-90e5-a889994e691f",
-   "id": "ffmpeg_source",
-   "versioned_id": "ffmpeg_source",
-   "settings": {
-    "local_file": "{{ASSETS}}/video/eq_bars_gradient.webm",
-    "is_local_file": true,
-    "looping": true,
-    "close_when_inactive": false,
-    "restart_on_activate": false,
-    "hw_decode": false
-   },
-   "mixers": 0,
-   "sync": 0,
-   "flags": 0,
-   "volume": 1.0,
-   "balance": 0.5,
-   "enabled": true,
-   "muted": false,
-   "push-to-mute": false,
-   "push-to-mute-delay": 0,
-   "push-to-talk": false,
-   "push-to-talk-delay": 0,
-   "hotkeys": {},
-   "deinterlace_mode": 0,
-   "deinterlace_field_order": 0,
-   "monitoring_type": 0,
-   "private_settings": {}
-  },
-  {
-   "prev_ver": 503316482,
    "name": "Live Tag",
    "uuid": "356f4988-8021-51cd-85ad-e038b9c7c658",
    "id": "ffmpeg_source",
@@ -573,7 +511,7 @@
     "text": "STARTING SOON",
     "font": {
      "face": "{{FONT_MONO}}",
-     "size": 30,
+     "size": 24,
      "flags": 1,
      "style": "Bold"
     },
@@ -610,9 +548,9 @@
     "text": "GLEICH\nGEHT'S LOS",
     "font": {
      "face": "{{FONT_FACE}}",
-     "size": 150,
-     "flags": 0,
-     "style": "Regular"
+     "size": 96,
+     "flags": 1,
+     "style": "Bold"
     },
     "color1": 4292273900,
     "color2": 4292273900,
@@ -646,13 +584,13 @@
    "settings": {
     "text": "Mach es dir bequem, wir starten in Kürze",
     "font": {
-     "face": "{{FONT_MONO}}",
-     "size": 30,
+     "face": "{{FONT_FACE}}",
+     "size": 28,
      "flags": 0,
      "style": "Regular"
     },
-    "color1": 4286089100,
-    "color2": 4286089100,
+    "color1": 4292273900,
+    "color2": 4292273900,
     "drop_shadow": false,
     "outline": false,
     "word_wrap": false
@@ -684,7 +622,7 @@
     "text": "PAUSE",
     "font": {
      "face": "{{FONT_MONO}}",
-     "size": 30,
+     "size": 24,
      "flags": 1,
      "style": "Bold"
     },
@@ -721,9 +659,9 @@
     "text": "BIN GLEICH\nZURÜCK",
     "font": {
      "face": "{{FONT_FACE}}",
-     "size": 150,
-     "flags": 0,
-     "style": "Regular"
+     "size": 96,
+     "flags": 1,
+     "style": "Bold"
     },
     "color1": 4292273900,
     "color2": 4292273900,
@@ -757,13 +695,13 @@
    "settings": {
     "text": "Kurze Pause, bleib dran",
     "font": {
-     "face": "{{FONT_MONO}}",
-     "size": 30,
+     "face": "{{FONT_FACE}}",
+     "size": 28,
      "flags": 0,
      "style": "Regular"
     },
-    "color1": 4286089100,
-    "color2": 4286089100,
+    "color1": 4292273900,
+    "color2": 4292273900,
     "drop_shadow": false,
     "outline": false,
     "word_wrap": false
@@ -795,7 +733,7 @@
     "text": "STREAM BEENDET",
     "font": {
      "face": "{{FONT_MONO}}",
-     "size": 30,
+     "size": 24,
      "flags": 1,
      "style": "Bold"
     },
@@ -832,9 +770,9 @@
     "text": "DANKE FÜRS\nZUSCHAUEN",
     "font": {
      "face": "{{FONT_FACE}}",
-     "size": 150,
-     "flags": 0,
-     "style": "Regular"
+     "size": 96,
+     "flags": 1,
+     "style": "Bold"
     },
     "color1": 4292273900,
     "color2": 4292273900,
@@ -868,13 +806,13 @@
    "settings": {
     "text": "Bis zum nächsten Mal",
     "font": {
-     "face": "{{FONT_MONO}}",
-     "size": 30,
+     "face": "{{FONT_FACE}}",
+     "size": 28,
      "flags": 0,
      "style": "Regular"
     },
-    "color1": 4286089100,
-    "color2": 4286089100,
+    "color1": 4292273900,
+    "color2": 4292273900,
     "drop_shadow": false,
     "outline": false,
     "word_wrap": false
@@ -906,7 +844,7 @@
     "text": "SIGNAL VERLOREN",
     "font": {
      "face": "{{FONT_MONO}}",
-     "size": 30,
+     "size": 24,
      "flags": 1,
      "style": "Bold"
     },
@@ -943,9 +881,9 @@
     "text": "VERBINDUNG\nUNTERBROCHEN",
     "font": {
      "face": "{{FONT_FACE}}",
-     "size": 150,
-     "flags": 0,
-     "style": "Regular"
+     "size": 96,
+     "flags": 1,
+     "style": "Bold"
     },
     "color1": 4292273900,
     "color2": 4292273900,
@@ -979,13 +917,13 @@
    "settings": {
     "text": "Gleich geht's weiter, bitte kurz warten",
     "font": {
-     "face": "{{FONT_MONO}}",
-     "size": 30,
+     "face": "{{FONT_FACE}}",
+     "size": 28,
      "flags": 0,
      "style": "Regular"
     },
-    "color1": 4286089100,
-    "color2": 4286089100,
+    "color1": 4292273900,
+    "color2": 4292273900,
     "drop_shadow": false,
     "outline": false,
     "word_wrap": false
@@ -1017,12 +955,12 @@
     "text": "@dc_onair",
     "font": {
      "face": "{{FONT_MONO}}",
-     "size": 26,
+     "size": 20,
      "flags": 1,
      "style": "Bold"
     },
-    "color1": 4280153032,
-    "color2": 4280153032,
+    "color1": 4286089100,
+    "color2": 4286089100,
     "drop_shadow": false,
     "outline": false,
     "word_wrap": false
@@ -1054,7 +992,7 @@
     "text": "PARTNER",
     "font": {
      "face": "{{FONT_MONO}}",
-     "size": 18,
+     "size": 16,
      "flags": 1,
      "style": "Bold"
     },
@@ -1090,8 +1028,8 @@
    "settings": {
     "text": "DC_ONAIR",
     "font": {
-     "face": "{{FONT_MONO}}",
-     "size": 26,
+     "face": "{{FONT_FACE}}",
+     "size": 54,
      "flags": 1,
      "style": "Bold"
     },
@@ -1128,7 +1066,7 @@
     "text": "IRL · OUTDOOR",
     "font": {
      "face": "{{FONT_MONO}}",
-     "size": 15,
+     "size": 16,
      "flags": 1,
      "style": "Bold"
     },
@@ -1165,9 +1103,9 @@
     "text": "",
     "font": {
      "face": "{{FONT_MONO}}",
-     "size": 22,
-     "flags": 1,
-     "style": "Bold"
+     "size": 17,
+     "flags": 0,
+     "style": "Regular"
     },
     "color1": 4292273900,
     "color2": 4292273900,
@@ -1365,6 +1303,78 @@
   },
   {
    "prev_ver": 503316482,
+   "name": "Web Card Ending",
+   "uuid": "4cd8a2ca-2876-5410-a9dd-9f9df8ed465e",
+   "id": "browser_source",
+   "versioned_id": "browser_source",
+   "settings": {
+    "is_local_file": true,
+    "local_file": "{{ASSETS}}/web/card_ending.html",
+    "url": "",
+    "width": 1920,
+    "height": 1080,
+    "fps_custom": true,
+    "fps": 60,
+    "css": "",
+    "shutdown": false,
+    "restart_when_active": false,
+    "reroute_audio": false
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 503316482,
+   "name": "Web Card Lost",
+   "uuid": "be94a30b-e87d-57da-97e2-ac1e336b5aa9",
+   "id": "browser_source",
+   "versioned_id": "browser_source",
+   "settings": {
+    "is_local_file": true,
+    "local_file": "{{ASSETS}}/web/card_lost.html",
+    "url": "",
+    "width": 1920,
+    "height": 1080,
+    "fps_custom": true,
+    "fps": 60,
+    "css": "",
+    "shutdown": false,
+    "restart_when_active": false,
+    "reroute_audio": false
+   },
+   "mixers": 0,
+   "sync": 0,
+   "flags": 0,
+   "volume": 1.0,
+   "balance": 0.5,
+   "enabled": true,
+   "muted": false,
+   "push-to-mute": false,
+   "push-to-mute-delay": 0,
+   "push-to-talk": false,
+   "push-to-talk-delay": 0,
+   "hotkeys": {},
+   "deinterlace_mode": 0,
+   "deinterlace_field_order": 0,
+   "monitoring_type": 0,
+   "private_settings": {}
+  },
+  {
+   "prev_ver": 503316482,
    "name": "_Lower Third Inhalt",
    "uuid": "135e04a2-911b-5ab9-a9a3-a1d66bf58c26",
    "id": "scene",
@@ -1412,8 +1422,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 32.0,
-       "y": 20.0
+       "x": 36.0,
+       "y": 42.0
       },
       "scale": {
        "x": 1.0,
@@ -1444,8 +1454,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 34.0,
-       "y": 62.0
+       "x": 38.0,
+       "y": 116.0
       },
       "scale": {
        "x": 1.0,
@@ -1508,7 +1518,7 @@
       "rot": 0.0,
       "pos": {
        "x": 40.0,
-       "y": 890.0
+       "y": 800.0
       },
       "scale": {
        "x": 1.0,
@@ -1600,12 +1610,12 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 40.0,
-       "y": 36.0
+       "x": 36.0,
+       "y": 28.0
       },
       "scale": {
-       "x": 0.09,
-       "y": 0.09
+       "x": 0.13,
+       "y": 0.13
       },
       "align": 5,
       "bounds_type": 0,
@@ -1632,8 +1642,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 96.0,
-       "y": 39.0
+       "x": 112.0,
+       "y": 44.0
       },
       "scale": {
        "x": 1.0,
@@ -1727,8 +1737,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 10.0,
-       "y": 5.0
+       "x": 22.0,
+       "y": 16.0
       },
       "scale": {
        "x": 1.0,
@@ -1759,8 +1769,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 62.0,
-       "y": 14.0
+       "x": 76.0,
+       "y": 28.0
       },
       "scale": {
        "x": 1.0,
@@ -1822,8 +1832,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 1590.0,
-       "y": 36.0
+       "x": 1540.0,
+       "y": 28.0
       },
       "scale": {
        "x": 1.0,
@@ -1948,7 +1958,7 @@
       "rot": 0.0,
       "pos": {
        "x": 0.0,
-       "y": 11.0
+       "y": 79.0
       },
       "scale": {
        "x": 1.0,
@@ -2011,7 +2021,7 @@
       "rot": 0.0,
       "pos": {
        "x": 0.0,
-       "y": 1034.0
+       "y": 962.0
       },
       "scale": {
        "x": 1.0,
@@ -2188,7 +2198,7 @@
    "id": "scene",
    "versioned_id": "scene",
    "settings": {
-    "id_counter": 11,
+    "id_counter": 6,
     "custom_size": false,
     "items": [
      {
@@ -2224,166 +2234,6 @@
       "private_settings": {}
      },
      {
-      "name": "EQ Bars Gradient",
-      "source_uuid": "313e990c-2d24-5a4d-90e5-a889994e691f",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 0.0,
-       "y": 864.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 2,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Starting Eyebrow",
-      "source_uuid": "e4e59723-711e-54e0-b392-f223bdc80f6a",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 290.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 3,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Starting",
-      "source_uuid": "d73b659b-12e8-5939-a8ef-d5aea6aa9c08",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 340.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 4,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Starting Sub",
-      "source_uuid": "5f624d5e-daf2-5b62-a26f-163ce4500048",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 700.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 5,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Handle",
-      "source_uuid": "db29bb2d-98e8-513f-b1f3-33f84893ea29",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 770.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 6,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
       "name": "Web Countdown Start",
       "source_uuid": "efe6833e-0ffd-5fea-8e95-e52bd53ce222",
       "visible": true,
@@ -2408,7 +2258,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 7,
+      "id": 2,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -2440,7 +2290,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 8,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -2472,7 +2322,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 9,
+      "id": 4,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -2504,7 +2354,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 10,
+      "id": 5,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -2536,7 +2386,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 11,
+      "id": 6,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -3147,8 +2997,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 50.0,
-       "y": 190.0
+       "x": 60.0,
+       "y": 110.0
       },
       "scale": {
        "x": 1.0,
@@ -3179,8 +3029,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 50.0,
-       "y": 190.0
+       "x": 60.0,
+       "y": 110.0
       },
       "scale": {
        "x": 1.0,
@@ -3211,8 +3061,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 50.0,
-       "y": 190.0
+       "x": 60.0,
+       "y": 110.0
       },
       "scale": {
        "x": 1.0,
@@ -3243,8 +3093,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 990.0,
-       "y": 190.0
+       "x": 980.0,
+       "y": 110.0
       },
       "scale": {
        "x": 1.0,
@@ -3275,8 +3125,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 990.0,
-       "y": 190.0
+       "x": 980.0,
+       "y": 110.0
       },
       "scale": {
        "x": 1.0,
@@ -3307,8 +3157,8 @@
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 990.0,
-       "y": 190.0
+       "x": 980.0,
+       "y": 110.0
       },
       "scale": {
        "x": 1.0,
@@ -3572,7 +3422,7 @@
       "rot": 0.0,
       "pos": {
        "x": 1330.0,
-       "y": 690.0
+       "y": 650.0
       },
       "scale": {
        "x": 1.0,
@@ -3604,7 +3454,7 @@
       "rot": 0.0,
       "pos": {
        "x": 1330.0,
-       "y": 690.0
+       "y": 650.0
       },
       "scale": {
        "x": 1.0,
@@ -3636,7 +3486,7 @@
       "rot": 0.0,
       "pos": {
        "x": 1330.0,
-       "y": 690.0
+       "y": 650.0
       },
       "scale": {
        "x": 1.0,
@@ -3993,7 +3843,7 @@
    "id": "scene",
    "versioned_id": "scene",
    "settings": {
-    "id_counter": 11,
+    "id_counter": 6,
     "custom_size": false,
     "items": [
      {
@@ -4029,166 +3879,6 @@
       "private_settings": {}
      },
      {
-      "name": "EQ Bars",
-      "source_uuid": "083027c7-87be-5d33-8938-0641018a7671",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 0.0,
-       "y": 864.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 2,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt BRB Eyebrow",
-      "source_uuid": "4df92ccf-436a-534d-9d27-70a0567a561e",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 290.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 3,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt BRB",
-      "source_uuid": "a4e2884e-e8d0-56b6-acb5-849296745b31",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 340.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 4,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt BRB Sub",
-      "source_uuid": "569de14a-79fa-564d-9c40-57e62ff6161e",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 700.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 5,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Handle",
-      "source_uuid": "db29bb2d-98e8-513f-b1f3-33f84893ea29",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 770.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 6,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
       "name": "Web Countdown BRB",
       "source_uuid": "4d267cb2-f732-5bb8-a55f-aebfce3b2693",
       "visible": true,
@@ -4213,7 +3903,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 7,
+      "id": 2,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -4245,7 +3935,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 8,
+      "id": 3,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -4277,7 +3967,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 9,
+      "id": 4,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -4309,7 +3999,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 10,
+      "id": 5,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -4341,7 +4031,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 11,
+      "id": 6,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -4382,7 +4072,7 @@
    "id": "scene",
    "versioned_id": "scene",
    "settings": {
-    "id_counter": 10,
+    "id_counter": 6,
     "custom_size": false,
     "items": [
      {
@@ -4418,14 +4108,14 @@
       "private_settings": {}
      },
      {
-      "name": "EQ Bars",
-      "source_uuid": "083027c7-87be-5d33-8938-0641018a7671",
+      "name": "Web Card Ending",
+      "source_uuid": "4cd8a2ca-2876-5410-a9dd-9f9df8ed465e",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
        "x": 0.0,
-       "y": 864.0
+       "y": 0.0
       },
       "scale": {
        "x": 1.0,
@@ -4450,14 +4140,14 @@
       "private_settings": {}
      },
      {
-      "name": "Txt Ending Eyebrow",
-      "source_uuid": "2b8c23bf-0bc6-5547-b87b-caa830e76381",
+      "name": "_Bug",
+      "source_uuid": "815068c4-736c-5e35-9509-acfe28c01225",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 120.0,
-       "y": 290.0
+       "x": 0.0,
+       "y": 0.0
       },
       "scale": {
        "x": 1.0,
@@ -4475,134 +4165,6 @@
       "crop_right": 0,
       "crop_bottom": 0,
       "id": 3,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Ending",
-      "source_uuid": "0c89786d-b4f2-51b1-a364-a2c3c7c3e0f7",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 340.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 4,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Ending Sub",
-      "source_uuid": "d291c14a-2734-5016-b0d3-a3c016648b67",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 700.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 5,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Handle",
-      "source_uuid": "db29bb2d-98e8-513f-b1f3-33f84893ea29",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 770.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 6,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Logo",
-      "source_uuid": "a67715a9-8cfc-5bff-a279-96e0843e0b97",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1440.0,
-       "y": 300.0
-      },
-      "scale": {
-       "x": 0.75,
-       "y": 0.75
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 7,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -4634,7 +4196,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 8,
+      "id": 4,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -4666,7 +4228,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 9,
+      "id": 5,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -4698,7 +4260,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 10,
+      "id": 6,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -4739,7 +4301,7 @@
    "id": "scene",
    "versioned_id": "scene",
    "settings": {
-    "id_counter": 10,
+    "id_counter": 6,
     "custom_size": false,
     "items": [
      {
@@ -4775,14 +4337,14 @@
       "private_settings": {}
      },
      {
-      "name": "EQ Bars",
-      "source_uuid": "083027c7-87be-5d33-8938-0641018a7671",
+      "name": "Web Card Lost",
+      "source_uuid": "be94a30b-e87d-57da-97e2-ac1e336b5aa9",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
        "x": 0.0,
-       "y": 864.0
+       "y": 0.0
       },
       "scale": {
        "x": 1.0,
@@ -4807,14 +4369,14 @@
       "private_settings": {}
      },
      {
-      "name": "Txt Lost Eyebrow",
-      "source_uuid": "416f85b9-cd80-5fca-967e-fab96304745f",
+      "name": "_Bug",
+      "source_uuid": "815068c4-736c-5e35-9509-acfe28c01225",
       "visible": true,
       "locked": false,
       "rot": 0.0,
       "pos": {
-       "x": 120.0,
-       "y": 290.0
+       "x": 0.0,
+       "y": 0.0
       },
       "scale": {
        "x": 1.0,
@@ -4832,134 +4394,6 @@
       "crop_right": 0,
       "crop_bottom": 0,
       "id": 3,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Lost",
-      "source_uuid": "88dbac2a-2131-590a-b0f8-fd6286a708bb",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 340.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 4,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Lost Sub",
-      "source_uuid": "ede1d18b-7f40-5dbb-bc9a-b7c038fdc750",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 700.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 5,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Txt Handle",
-      "source_uuid": "db29bb2d-98e8-513f-b1f3-33f84893ea29",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 120.0,
-       "y": 770.0
-      },
-      "scale": {
-       "x": 1.0,
-       "y": 1.0
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 6,
-      "group_item_backup": false,
-      "scale_filter": "disable",
-      "blend_method": "default",
-      "blend_type": "normal",
-      "private_settings": {}
-     },
-     {
-      "name": "Logo",
-      "source_uuid": "a67715a9-8cfc-5bff-a279-96e0843e0b97",
-      "visible": true,
-      "locked": false,
-      "rot": 0.0,
-      "pos": {
-       "x": 1440.0,
-       "y": 300.0
-      },
-      "scale": {
-       "x": 0.75,
-       "y": 0.75
-      },
-      "align": 5,
-      "bounds_type": 0,
-      "bounds_align": 0,
-      "bounds": {
-       "x": 0.0,
-       "y": 0.0
-      },
-      "crop_left": 0,
-      "crop_top": 0,
-      "crop_right": 0,
-      "crop_bottom": 0,
-      "id": 7,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -4991,7 +4425,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 8,
+      "id": 4,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -5023,7 +4457,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 9,
+      "id": 5,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
@@ -5055,7 +4489,7 @@
       "crop_top": 0,
       "crop_right": 0,
       "crop_bottom": 0,
-      "id": 10,
+      "id": 6,
       "group_item_backup": false,
       "scale_filter": "disable",
       "blend_method": "default",
